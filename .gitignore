@@ -1,0 +1,42 @@
+# 在项目根目录创建 .gitignore 文件，内容如下：
+echo "# Django
+*.pyc
+*/*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Database
+*.sqlite3
+*.db
+
+# Static files
+/staticfiles/
+/media/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+
+# Django migrations (保留迁移文件)
+!/bookings/migrations/
+!/bookings/migrations/__init__.py" > .gitignore
